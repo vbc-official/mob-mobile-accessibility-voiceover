@@ -1,0 +1,17 @@
+{
+  "name": "mob-mobile-accessibility-voiceover",
+  "displayName": "Mobile Accessibility Audits for VoiceOver, TalkBack, and Dynamic Type (Kiểm toán Accessibility Mobile cho VoiceOver, TalkBack và Dynamic Type)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-mobile-accessibility-voiceover",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Mobile Accessibility Audits for VoiceOver, TalkBack, and Dynamic Type | Kiểm toán Accessibility Mobile cho VoiceOver, TalkBack và Dynamic Type - Kiểm tra và khắc phục lỗi accessibility",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-mobile-accessibility-voiceover (Kiểm toán Accessibility Mobile cho VoiceOver, TalkBack và Dynamic Type) to my current task",
+    "Validate inputs and checklist for mob-mobile-accessibility-voiceover"
+  ]
+}
